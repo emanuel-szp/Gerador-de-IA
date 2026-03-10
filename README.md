@@ -9,8 +9,6 @@ Gerar conteúdo automaticamente usando IA
 
 Interface simples e intuitiva
 
-Campo para inserir prompt
-
 Botão para gerar resposta
 
 Exibição do resultado em tempo real
@@ -27,4 +25,3 @@ JavaScript
 
 API de Inteligência Artificial
 
-Git e GitHub
